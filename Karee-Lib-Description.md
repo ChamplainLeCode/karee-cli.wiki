@@ -185,5 +185,25 @@ class  AuthenticationController {
   )
 ```
 
-
 ## Generate source & Run
+
+
+- <b>Generate source:</b>
+  
+	You have to run `karee source` command every time that 
+	- You added a new screen
+	- You changed the screen name
+	- You added a new controller
+	- You changed any method's signature in some controller
+	The Karee-CLI command to execute is `karee source` after you can run `flutter run` or simply `karee run` to execute the last two commands.
+
+<table>
+	<tr>
+		<td>
+			<img src="https://user-images.githubusercontent.com/26502711/106355907-7be74700-62fb-11eb-84cb-f0e92408f5b2.png" />
+		</td>
+		<td>
+			<img src="https://user-images.githubusercontent.com/26502711/106355939-bd77f200-62fb-11eb-93b2-bae085fff1a7.png" />
+		</td>
+	</tr>
+</table>
