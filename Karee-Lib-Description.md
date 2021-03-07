@@ -122,7 +122,8 @@ void  registeredRoute() {
 }
 ```
 
-Explain what `Route.on( path , action )` means, simply we can say that this bind your route represents by `path` to specific `action` . 
+Explain what `Route.on( path , action )` means, simply, we can say that <b>Route.on</b> associates the event represented by the `path` to a specific `action` . 
+
 	action can be
 - `short functional notation`: Like function name ( *means that it has been already defined* ) or short function notation
  ```javascript
