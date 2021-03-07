@@ -174,7 +174,7 @@ class  AuthenticationController {
 		- `routeName` it is the same path or event defined in the [Routes.dart](#setup-the-application-routes) file
 		- `parameter` it is the arguments list that should be injected in your Route action
 	
-  ! Hope you have fun 😌😎
+  ! Hope you have fun `😌😎`
   
   Now let's define the way to switch from home to login screen 
  ```Dart
