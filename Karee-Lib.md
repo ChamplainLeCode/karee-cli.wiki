@@ -1,22 +1,23 @@
 
-# Karee
-Let's build your first Flutter Applications using MVC Design Pattern.
+# Karee Lib
 
-To take full advantages of Karee you should know what it offers you
-- Karee-CLI a command line interface that help you to manage Karee
+Karee lib is a Dart library
+
+To take full advantage of Karee, you should know what it offers to you
+
 - Karee library a dart lib very useful to
   - Organize your project's files and folders
   - Manage your files and classes names
-  - Manage your application's Navigation with custom constants
+  - Manage your application's navigation with custom constants
   - Generate all your stateless and stateful screens with names
   - Generate all your controllers
   - Organize your application routes with various structure
-  - Generate additionals source
+  - Generate additional source
 
 With Karee you should not care because.
 
 - Karee works with `No class Inheritance` on your controller or screen
-- Karee use the powerful of `@Annotations` like `@Controller` and `@Screen`
+- Karee takes advantage of the power of `Annotations`
 - Karee is fast
 
-# Get Started with `Karee` and `Karee-CLI`
+# Let's discover [Karee-Lib]()
