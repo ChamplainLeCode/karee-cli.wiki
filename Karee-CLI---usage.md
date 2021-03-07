@@ -57,3 +57,5 @@ it will first generate additional files before run your flutter application
 ```shell
     karee run
 ```
+
+## Let's start with [Karee Lib](./Karee-Lib)
