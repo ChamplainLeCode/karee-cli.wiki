@@ -16,8 +16,9 @@ To take full advantage of Karee, you should know what it offers to you
 
 With Karee you should not care because.
 
+- Karee is fast
 - Karee works with `No class Inheritance` on your controller or screen
 - Karee takes advantage of the power of `Annotations`
-- Karee is fast
+
 
 # Let's discover [Karee-Lib]()
