@@ -19,13 +19,14 @@ Karee's GitHub issue trackers are not intended to provide Karee help or support.
 
     GitHub Discussions
     StackOverflow
+    Karee Discord Server
     flutter.bixterprise.com Forums
 
 Core Development Discussion
 
 You may propose new features or improvements of existing Karee behavior in the Karee Ideas issue board. If you propose a new feature, please be willing to implement at least some of the code that would be needed to complete the feature.
 
-Informal discussion regarding bugs, new features, and implementation of existing features takes place in the #internals channel of the Karee Discord. Champlain Marius, the maintainer of Karee, is typically present in the channel on weekdays from 8am-5pm GMT +1 Paris, and sporadically present in the channel at other times.
+Informal discussion regarding bugs, new features, and implementation of existing features takes place in the #internals channel of the Karee Discord Server. Champlain Marius, the maintainer of Karee, is typically present in the channel on weekdays from 8am-5pm GMT +1 Paris, and sporadically present in the channel at other times.
 
 # Which Branch?
 
